@@ -1,0 +1,164 @@
+/* assets/style.css - clean simple layout inspired by provided image */
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+  color: #223;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+/* Left side (GIF + tagline) */
+.left {
+  flex: 1.1;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.side-gif {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(35, 40, 60, 0.08);
+}
+
+.slogan {
+  margin-top: 16px;
+  font-weight: 600;
+  color: #2b3a67;
+}
+
+/* Right side (card) */
+.right {
+  flex: 0.8;
+  max-width: 420px;
+}
+
+.card {
+  background: #fff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(35, 40, 60, 0.06);
+}
+
+.card h2 {
+  margin: 0 0 14px 0;
+  color: #122;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #465;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 1px solid #e1e6f0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn {
+  margin-top: 18px;
+  width: 100%;
+  padding: 10px 12px;
+  background: #1766d1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+  transition: 0.15s;
+}
+
+.small {
+  font-size: 13px;
+  margin-top: 12px;
+  color: #667;
+}
+
+.small a {
+  color: #1766d1;
+  text-decoration: none;
+}
+
+.msg {
+  background: #fff3cd;
+  border: 1px solid #ffe8a1;
+  color: #6b4c00;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* header/dashboard */
+.page header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(25, 30, 50, 0.04);
+  border-radius: 8px;
+  margin: 24px;
+}
+
+.page main {
+  padding: 24px;
+}
+
+.page .box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(25, 30, 50, 0.03);
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .left,
+  .right {
+    max-width: 720px;
+    width: 100%;
+  }
+
+  .left {
+    order: 1;
+  }
+
+  .right {
+    order: 2;
+  }
+}
